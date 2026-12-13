@@ -2,9 +2,13 @@
 {
   home = {
     packages = with pkgs; [
+      coreutils
       gnumake
       kitty
       wofi
+      btop
+      procs
+      zip
     ];
 
     username = "niels";
